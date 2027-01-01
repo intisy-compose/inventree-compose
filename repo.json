@@ -1,0 +1,12 @@
+{
+  "format": 4,
+  "name": "inventree-compose",
+  "description": "Self-hosted InvenTree in Docker over Tailscale, with a catalog tool that drives the inventory from TOML files and prints QR labels",
+  "topics": [
+    "docker-compose",
+    "inventory",
+    "inventree",
+    "self-hosted",
+    "tailscale"
+  ]
+}
