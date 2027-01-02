@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "from": "307ac9b58717601cbca680ed960fbe997df3512af2cc0de715480249c0c57d86",
+  "jobs": {
+    "stack": {
+      "run": [
+        ["cmake","-P",{"source":"shared/stack.cmake"},"inventree-compose"]
+      ],
+      "minutes": 15,
+      "tools": {
+        "cmake": "4.4.4"
+      }
+    },
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy-compose/inventree-compose","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
