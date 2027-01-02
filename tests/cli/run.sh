@@ -710,7 +710,7 @@ check "the GitHub URL" called "^git -C .* config submodule.data.url https://gith
 check "fetches the ref" called "^git -C .*/data fetch -q origin v2$"
 check "says where data is" said "data now at 0abc123"
 run_cli data use
-check "no source is the template from .gitmodules" called "^git -C .* config submodule.data.url https://github.com/intisy-compose/inventree-data-template.git$"
+check "no source is the template from .gitmodules" called "^git -C .* config submodule.data.url https://github.com/someone/inventree-data-template.git$"
 run_cli data bogus
 check "an unknown subcommand shows the usage" status_is 1
 finish
